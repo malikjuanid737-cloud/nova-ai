@@ -1,0 +1,6 @@
+{
+  "name": "AI Skill Companion",
+  "description": "Master new skills with specialized AI learning agents, interactive roadmaps, and custom LLM settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
